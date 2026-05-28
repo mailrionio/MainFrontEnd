@@ -1,0 +1,26 @@
+/* Webkit browsers (Chrome, Safari) */
+.template::-webkit-scrollbar {
+  width: 7px !important;
+}
+.template::-webkit-scrollbar-track {
+  background: #f4f4f4;
+  border-radius: 6px;
+}
+.template::-webkit-scrollbar-thumb {
+  background: #858484 !important;
+  border-radius: 6px;
+}
+.template::-webkit-scrollbar-thumb:hover {
+  background: #666666 !important;
+}
+
+/* Firefox */
+.template {
+  scrollbar-width: thin;
+  scrollbar-color: #858484 #f4f4f4;
+}
+
+/* Edge and IE */
+.template {
+  -ms-overflow-style: -ms-autohiding-scrollbar;
+}
